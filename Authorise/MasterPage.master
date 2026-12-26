@@ -1,0 +1,194 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="Authorise_MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head runat="server">
+     <title></title>
+       <%--<link rel="stylesheet" href="htps://www.w3schools.com/w3css/4/w3.css" />--%>
+       
+       <link href="~/Styles/w3.css" rel="stylesheet" type="text/css" />
+     <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" /> <%--for getting icon font--%>
+      <link rel="shortcut icon" type="image/x-icon" href="~/SiteImg/LabIcon.ico" />
+    <asp:ContentPlaceHolder id="ContentPlaceHolder2" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">   
+    
+
+    <%--<link href="MenuFile/jquery-ui-1.8.1.custom.css" rel="stylesheet" type="text/css">--%>
+    <script src="MenuFile/jquery-1.4.2.js" type="text/javascript"></script>
+    <script src="MenuFile/jquery-ui.js" type="text/javascript"></script>
+    <script src="MenuFile/default.js" type="text/javascript"></script>
+    <link href="MenuFile/VerticalMenu.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+    
+</style>
+
+
+<script type="text/javascript">
+            	    function Blink(controlId) {
+            	        var control = document.getElementById(controlId);
+            	        control.style.color = control.style.color == 'red' ? 'blue' : 'red';
+            	    }
+
+            	    function CallBlink(controlId) {
+            	        setInterval(function () { Blink(controlId); }, 100);
+            	    }
+	</script>
+             <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>   	
+
+</head>
+<body style=" background-color:#1D347D">
+    <form id="form1" runat="server">
+
+        <div>
+                <span class="leftposition"> 
+                           <div class="lefticon">
+                           <img src="../AppImg/Logo1.png" style="height:105px; width:inherit" />
+                           </div>
+                
+      
+  <div id="mySidenav" class="vertical-menu">
+      
+ <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+<div id="divAccordion" class="ui-accordion ui-widget ui-helper-reset ui-accordion-icons" role="tablist">
+    
+     <div style="height:37px">
+        <a  class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="color:white; padding-left:29px" href="MainPage.aspx">
+            Home</a>
+    </div>
+    <div>
+        <h3 style="color:white" class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" role="tab" aria-expanded="true" tabindex="0"><span class="ui-icon ui-icon-triangle-1-s"></span><a style="color:white" href="#" tabindex="-1">
+            Setup</a>
+        </h3>
+        <div class="menuitem ui-widget-content ui-corner-bottom ui-accordion-content-active" style="display: block; " role="tabpanel">
+            <a href="SetupUnit.aspx" > <i class="fa fa-wrench" style="font-size:24px"></i> Unit </a>
+      <a href="SetupItemForm.aspx"  > <i class="fa fa-wrench" style="font-size:24px"></i> Item </a>
+      <a href="SetupSupplierForm.aspx" > <i class="fa fa-wrench" style="font-size:24px"></i> Supplier </a>
+        <a href="SetupBuyerForm.aspx"> <i class="fa fa-wrench" style="font-size:24px"></i> Buyer </a>
+        <a href="SetupRecipeForm.aspx" > <i class="fa fa-wrench" style="font-size:24px"></i> Recipe Item </a>
+        <a href="SetupAgent.aspx"> <i class="fa fa-wrench" style="font-size:24px"></i> Agent </a>
+        </div>
+    </div>
+     <div>
+        <h3 style="color:white" class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" role="tab" aria-expanded="true" tabindex="0"><span class="ui-icon ui-icon-triangle-1-s"></span><a style="color:white" href="#" tabindex="-1">
+            Search</a>
+        </h3>
+        <div class="menuitem ui-widget-content ui-corner-bottom ui-accordion-content-active" style="display: block; " role="tabpanel">
+            <a href="LCInfoSearch_Form.aspx"> <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Search LC</a>
+        <a href="SearchImportForm.aspx" > <i class="fa fa-money" style="font-size:24px"></i> Invoice</a>
+        <a href="SearchGRNForm.aspx" > <i class="fa fa-money" style="font-size:24px"></i> GRN</a>
+      <a href="SearchExportForm.aspx" > <i class="fa fa-ship" style="font-size:24px"></i> Export</a>
+      <a href="SearchConsumption.aspx" > <i class="fa fa-area-chart" style="font-size:24px"></i> Consumption</a>
+     <a href="SearchStockForm.aspx" > <i class="fa fa-circle-o-notch" style="font-size:24px"></i> Stock</a>
+      <a href="Import_Statement_Form.aspx" > <i class="fa fa-file-text" style="font-size:24px"></i> Import Satement</a>
+      <a href="Export_Statement_Form.aspx" > <i class="fa fa-file-text-o" style="font-size:24px"></i> Export Satement</a>
+            
+    </div>
+</div>
+     <div>
+        <h3 style="color:white" class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" role="tab" aria-expanded="true" tabindex="0"><span class="ui-icon ui-icon-triangle-1-s"></span><a style="color:white" href="#" tabindex="-1">
+            Report</a>
+        </h3>
+        <div class="menuitem ui-widget-content ui-corner-bottom ui-accordion-content-active" style="display: block; " role="tabpanel">
+            <a href="ConsumptionCertificate_Search.aspx" > <i class="fa fa-file-o" style="font-size:24px"></i> Certificate </a>
+      <a href="ImportStatement_RPT_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Import Report</a>
+      <a href="ExportStatement_RPT_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Export Report</a>
+        <a href="BondReportSearch_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Bond Register</a>
+        <a href="StockStatement_RPT_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Stock Report</a>
+
+    </div>
+</div>
+    <div>
+        <h3 style="color:white" class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" role="tab" aria-expanded="true" tabindex="0"><span class="ui-icon ui-icon-triangle-1-s"></span><a style="color:white" href="#" tabindex="-1">
+            Import</a>
+        </h3>
+        <div class="menuitem ui-widget-content ui-corner-bottom ui-accordion-content-active" style="display: block; " role="tabpanel">
+          <a href="LCInfo_Form.aspx" > <i class="fa fa-file-o" style="font-size:24px"></i> LC </a>
+      <a href="ImportBROut_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Invoice</a>
+      <a href="GRNInfo_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> GRN</a>
+        <a href="ImportBROutView_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Read Out</a>
+        <a href="AmendmentInfo_Form.aspx" > <i class="fa fa-file-pdf-o" style="font-size:24px"></i> Amendment</a>
+        
+    </div>
+</div>
+   <div>
+        <h3 style="color:white" class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" role="tab" aria-expanded="true" tabindex="0"><span class="ui-icon ui-icon-triangle-1-s"></span><a style="color:white" href="#" tabindex="-1">
+            Export</a>
+        </h3>
+        <div class="menuitem ui-widget-content ui-corner-bottom ui-accordion-content-active" style="display: block; " role="tabpanel">
+            <a href="ExportInvoiceForm.aspx"> <i class="fa fa-file-pdf-o" style="font-size:24px"></i> &nbsp; New Invoice</a>
+  <a href="ExportMetModifyForm.aspx"> <i class="fa fa-ship" style="font-size:24px"></i> &nbsp; Modify Invoice</a>
+  <a href="ExportForm.aspx"> <i class="fa fa-spinner" style="font-size:24px"></i> &nbsp; Generate Certificate</a>
+  <a href="ExportDocBackForm.aspx"> <i class="fa fa-refresh" style="font-size:24px"></i> &nbsp; Return Document</a>
+  <a href="Certificate.aspx"> <i class="fa fa-trash" style="font-size:24px"></i> &nbsp; Delete Certificate</a>
+
+    </div>
+</div>
+    <div>
+        <h3 style="color:white" class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" role="tab" aria-expanded="true" tabindex="0"><span class="ui-icon ui-icon-triangle-1-s"></span><a style="color:white" href="#" tabindex="-1">
+            Cash Incentive</a>
+        </h3>
+        <div class="menuitem ui-widget-content ui-corner-bottom ui-accordion-content-active" style="display: block; " role="tabpanel">
+            <a href="ExpInvStatus_Form.aspx"> <i class="fa fa-file-pdf-o" style="font-size:24px"></i> &nbsp;Change Invoice Status</a>
+  <a href="ExpInvTrans_Form.aspx"> <i class="fa fa-ship" style="font-size:24px"></i> &nbsp; Send Invoice</a>
+  <a href="Exp_Inv_Receive_Form.aspx"> <i class="fa fa-spinner" style="font-size:24px"></i> &nbsp; Receive Invoice</a>
+
+    </div>
+</div>
+     </div>
+      
+    </div>
+       <span style="font-size:20px; background-color: #142558; cursor:pointer; color:White"  onclick="openNav()">&#9776; open</span> 
+      </span>
+<script>
+                    function openNav() {
+                        document.getElementById("mySidenav").style.width = "inherit";
+                    }
+
+                    function closeNav() {
+                        document.getElementById("mySidenav").style.width = "0";
+                    }
+</script>
+              
+                    <span class="middleposition" > 
+                       <div style="padding:3px">
+                   <div style="font-size: medium;  font-family: 'Century Gothic'; 
+color:Gray; font-weight: bold;" align="right" valign="middle">
+                        <asp:Button ID="btnCatalogMaster" runat="server" BackColor="White" 
+                                        BorderStyle="None" Font-Bold="True" Font-Italic="False" 
+                                        Font-Names="Mongolian Baiti" Font-Size="Large" ForeColor="Black" 
+                                        Height="26px" onclick="btnCatalogMaster_Click" Text="BOND" 
+                                        ToolTip="If you face any problem click here for auto refreshment" UseSubmitBehavior="False" />
+            &nbsp;
+            <asp:Label ID="Label1" runat="server" ForeColor="#666666" Text="Login as"></asp:Label>
+                                    &nbsp;<asp:Label ID="lbluserloginid" runat="server" ForeColor="#666666" Font-Names="Bahnschrift SemiLight Condensed" Font-Underline="True"></asp:Label>
+                                    &nbsp;<asp:LinkButton ID="Linkbtnlogout" runat="server" 
+                                        onclick="Linkbtnlogout_Click">Logout</asp:LinkButton>
+
+                                    &nbsp;
+                   </div>
+                          <div style="padding:10px">
+                        <div style="padding:10px; border:1px solid ;font-size: medium;  font-family: 'Century Gothic'; color:Gray; font-weight: bold;" 
+                                    align="left" valign="top">
+
+<asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+                        </div>
+                        </div>
+                       </div>
+                        </span>
+             
+    
+    </div>
+
+      
+    </form>
+</body>
+</html>

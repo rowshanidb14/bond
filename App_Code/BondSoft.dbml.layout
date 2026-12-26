@@ -1,0 +1,393 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 18.25, 18.875" name="BondSoft">
+  <DataContextMoniker Name="/BondSoftDataContext" />
+  <nestedChildShapes>
+    <classShape Id="6a59fe3c-6466-4af4-9eb2-91502dff00f2" absoluteBounds="7.5, 10.875, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/BondSoftDataContext/UnitInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9361c496-fc96-45da-9d64-045eadc5223d" absoluteBounds="7.515, 11.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dfa168ac-0c02-4d76-9a76-7bc1a0eed601" absoluteBounds="6, 3.875, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/BondSoftDataContext/UserPermissionTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8e8d3d96-e078-4873-b992-77fc5721736c" absoluteBounds="6.015, 4.335, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="36ab1772-b797-4e5d-b66b-fdec7ea25c5a" absoluteBounds="4, 0.75, 2, 2.5401025390625">
+      <DataClassMoniker Name="/BondSoftDataContext/ExpMetConsumptionTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="49c5c4d8-2487-41dc-8fa0-acdd6a3703ab" absoluteBounds="4.015, 1.21, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="304701ed-9319-42b0-b63e-fef9f921391e" isExpanded="false" absoluteBounds="0.625, 11.625, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/SupplierInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="06a5b636-7dc1-48a9-b5a8-5579ddf90449" absoluteBounds="0.63999999999999968, 12.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3deb2aa0-11c2-423b-8446-8690d5cdf4dc" isExpanded="false" absoluteBounds="6.375, 17.25, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ExpMetConsumptionView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d78583a5-852a-455e-a76d-050c8cb9c2fd" absoluteBounds="6.39, 17.71, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="90aa56fb-e096-4fef-882b-cd8089b8ceae" absoluteBounds="3.75, 8.375, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/BondSoftDataContext/RecipeInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f7fcebe1-3515-4671-8431-0f8139db635d" absoluteBounds="3.7649999999999997, 8.835, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="01311d9d-5e20-4789-89fb-6fbd3395e713" isExpanded="false" absoluteBounds="7.125, 8.625, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ItemInfo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dcba7ce0-bcc0-4b61-aff0-afc072e039eb" absoluteBounds="7.14, 9.085, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8f0d7afb-0e67-446a-b80d-d498f0ba118c" absoluteBounds="10, 10, 2, 3.1170068359375">
+      <DataClassMoniker Name="/BondSoftDataContext/ImportItemTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8d5c422e-fa66-422a-a703-468a1d2dd289" absoluteBounds="10.015, 10.46, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(9.125 : 8.85); (10.8854166666667 : 8.85 : JumpStart); (11.0520833333333 : 8.85 : JumpEnd); (11.5156275 : 8.85); (11.5156275 : 10)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ItemInfo/ItemInfo_ImportItemTab" />
+      <nodes>
+        <classShapeMoniker Id="01311d9d-5e20-4789-89fb-6fbd3395e713" />
+        <classShapeMoniker Id="8f0d7afb-0e67-446a-b80d-d498f0ba118c" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="43e93e77-bb6e-4be1-b539-a61fa90f58eb" isExpanded="false" absoluteBounds="12.75, 9.75, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ImportInvGRNItem_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="534d251a-a5eb-4abd-b220-df49b5b10d60" absoluteBounds="12.765, 10.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(12 : 11.5585034179687); (12.375 : 11.5585034179687); (12.375 : 9.975); (12.75 : 9.975)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ImportItemTab/ImportItemTab_ImportInvGRNItem_Tab" />
+      <nodes>
+        <classShapeMoniker Id="8f0d7afb-0e67-446a-b80d-d498f0ba118c" />
+        <classShapeMoniker Id="43e93e77-bb6e-4be1-b539-a61fa90f58eb" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="282b6c4f-b4e1-4982-bdbc-3f0d3e896c5d" isExpanded="false" absoluteBounds="13.375, 1.5, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/AmendmentItem_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5f5af605-f422-4e96-9667-837eb8e37dda" absoluteBounds="13.39, 1.96, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c3022dff-713d-4e7d-addb-20f3d198d3bc" isExpanded="false" absoluteBounds="12.5, 7.375, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ImportInvGRN_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cfe91c71-1d5f-4057-a08e-984e18e86b27" absoluteBounds="12.515, 7.835, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(13.625 : 7.825); (13.625 : 9.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ImportInvGRN_Tab/ImportInvGRN_Tab_ImportInvGRNItem_Tab" />
+      <nodes>
+        <classShapeMoniker Id="c3022dff-713d-4e7d-addb-20f3d198d3bc" />
+        <classShapeMoniker Id="43e93e77-bb6e-4be1-b539-a61fa90f58eb" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="b4c2c949-39d8-4dde-be9f-e82c86b0dd5a" isExpanded="false" absoluteBounds="0.625, 9.5, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/AgentInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7926b5a1-7458-4c96-9c13-a6f460e487a4" absoluteBounds="0.63999999999999968, 9.96, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d4831510-7c76-40cf-bbcd-9e601fdc453b" isExpanded="false" absoluteBounds="16, 2.25, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/LCInfo_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5cdebf80-b87f-487a-ad96-6d2249dc6d1c" absoluteBounds="16.015, 2.71, 1.9700000000000002, 6.0184326171875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="61dae045-85d0-4c9d-8c5d-fa26f42d9012" absoluteBounds="9.375, 3.375, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/BondSoftDataContext/UserInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="62336182-3ad9-4c3a-bc71-2daeefc033f4" absoluteBounds="9.39, 3.835, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(9.375 : 4.70274983723958); (8 : 4.70274983723958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/UserInfoTab/UserInfoTab_UserPermissionTab" />
+      <nodes>
+        <classShapeMoniker Id="61dae045-85d0-4c9d-8c5d-fa26f42d9012" />
+        <classShapeMoniker Id="dfa168ac-0c02-4d76-9a76-7bc1a0eed601" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="9d1b61b6-e814-4a60-bad4-7a9308be74e8" isExpanded="false" absoluteBounds="9.125, 2.375, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/AmendmentInfo_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="929296a5-aad9-471f-962d-38a495dd324c" absoluteBounds="9.14, 2.835, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(10.125 : 2.375); (10.125 : 1.725); (13.375 : 1.725)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/AmendmentInfo_Tab/AmendmentInfo_Tab_AmendmentItem_Tab" />
+      <nodes>
+        <classShapeMoniker Id="9d1b61b6-e814-4a60-bad4-7a9308be74e8" />
+        <classShapeMoniker Id="282b6c4f-b4e1-4982-bdbc-3f0d3e896c5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(17 : 2.25); (17 : 2); (15.625 : 2); (15.625 : 2.2); (14.5833333333333 : 2.2 : JumpStart); (14.4166666666667 : 2.2 : JumpEnd); (13.375 : 2.2); (13.375 : 2.6); (11.125 : 2.6)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/LCInfo_Tab/LCInfo_Tab_AmendmentInfo_Tab" />
+      <nodes>
+        <classShapeMoniker Id="d4831510-7c76-40cf-bbcd-9e601fdc453b" />
+        <classShapeMoniker Id="9d1b61b6-e814-4a60-bad4-7a9308be74e8" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="9dd2c982-e453-409c-821d-606a1b7cfd6d" isExpanded="false" absoluteBounds="6.25, 6.625, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/RecipeItemTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="33ed0cf1-5092-4320-8e21-cdd9125007c9" absoluteBounds="6.265, 7.085, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(7.65625 : 8.625); (7.65625 : 7.075)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ItemInfo/ItemInfo_RecipeItemTab" />
+      <nodes>
+        <classShapeMoniker Id="01311d9d-5e20-4789-89fb-6fbd3395e713" />
+        <classShapeMoniker Id="9dd2c982-e453-409c-821d-606a1b7cfd6d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 9.73784912109375); (6.65625 : 9.73784912109375); (6.65625 : 7.075)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/RecipeInfoTab/RecipeInfoTab_RecipeItemTab" />
+      <nodes>
+        <classShapeMoniker Id="90aa56fb-e096-4fef-882b-cd8089b8ceae" />
+        <classShapeMoniker Id="9dd2c982-e453-409c-821d-606a1b7cfd6d" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="fd46402f-8bbb-4624-96a2-4659de8e32d4" absoluteBounds="13.625, 2.375, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/BondSoftDataContext/LCItem_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fbd4163b-ce0b-4a5a-a157-88b64a55a9eb" absoluteBounds="13.64, 2.835, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(15.21875 : 5.29970540364583); (15.21875 : 12.3690076269531); (12 : 12.3690076269531)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/LCItem_Tab/LCItem_Tab_ImportItemTab" />
+      <nodes>
+        <classShapeMoniker Id="fd46402f-8bbb-4624-96a2-4659de8e32d4" />
+        <classShapeMoniker Id="8f0d7afb-0e67-446a-b80d-d498f0ba118c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(14.5 : 2.375); (14.5 : 1.95)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/LCItem_Tab/LCItem_Tab_AmendmentItem_Tab" />
+      <nodes>
+        <classShapeMoniker Id="fd46402f-8bbb-4624-96a2-4659de8e32d4" />
+        <classShapeMoniker Id="282b6c4f-b4e1-4982-bdbc-3f0d3e896c5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(16 : 2.5375); (15.625 : 2.5375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/LCInfo_Tab/LCInfo_Tab_LCItem_Tab" />
+      <nodes>
+        <classShapeMoniker Id="d4831510-7c76-40cf-bbcd-9e601fdc453b" />
+        <classShapeMoniker Id="fd46402f-8bbb-4624-96a2-4659de8e32d4" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="f8f2de72-3dd7-4db5-8a37-74491f287e32" isExpanded="false" absoluteBounds="9.75, 0.75, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/LCItemTemp_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1c8bce6a-0005-4aac-9b01-85d1f6d04300" absoluteBounds="9.765, 1.21, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="25c5dadd-34a1-4508-9d6c-8075a3970624" isExpanded="false" absoluteBounds="0.5, 16.5, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Complete_ItemInfo_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bd78f4f8-f05d-41e6-8e05-f6b7d0396d95" absoluteBounds="0.515, 16.96, 1.9700000000000002, 15.2489013671875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4c8d9ba5-c4a6-4475-bbf8-bb7252279d4e" isExpanded="false" absoluteBounds="3.5, 17.375, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Stock_Info_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5aced5a6-a9b6-447e-9a8b-abf080975a3f" absoluteBounds="3.5150000000000006, 17.835, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0eec9f39-9b4a-4278-8f53-b0a80e64036e" isExpanded="false" absoluteBounds="6.375, 17.875, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/AmendmentInfo_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d64d1811-b554-433c-9dad-afa24921fd12" absoluteBounds="6.39, 18.335, 1.9700000000000002, 7.941446940104167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f01e24ab-8ba5-4a44-92f2-a209b831c855" absoluteBounds="3.75, 3.875, 2, 3.1170068359374996">
+      <DataClassMoniker Name="/BondSoftDataContext/ExpMeterialUsedTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="25073dca-0cfe-4ca7-b703-772fa56485d6" absoluteBounds="3.7649999999999997, 4.335, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(4.875 : 3.875); (4.875 : 3.2901025390625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ExpMeterialUsedTab/ExpMeterialUsedTab_ExpMetConsumptionTab" />
+      <nodes>
+        <classShapeMoniker Id="f01e24ab-8ba5-4a44-92f2-a209b831c855" />
+        <classShapeMoniker Id="36ab1772-b797-4e5d-b66b-fdec7ea25c5a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(7.125 : 8.625); (7 : 8.5); (7 : 7.3670068359375); (6.73958333333333 : 7.3670068359375 : JumpStart); (6.57291666666667 : 7.3670068359375 : JumpEnd); (6.125 : 7.3670068359375); (5.75 : 6.9920068359375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ItemInfo/ItemInfo_ExpMeterialUsedTab" />
+      <nodes>
+        <classShapeMoniker Id="01311d9d-5e20-4789-89fb-6fbd3395e713" />
+        <classShapeMoniker Id="f01e24ab-8ba5-4a44-92f2-a209b831c855" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="58723eab-4ae5-4d1e-b985-72b533cbd880" isExpanded="false" absoluteBounds="6, 15.75, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/CalculationBasedOn_Recipe" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2e7929b8-aae7-4270-8faa-cc1266fc1695" absoluteBounds="6.015, 16.21, 1.9700000000000002, 4.2877197265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e9957125-13b3-4963-bee2-6f6f3fe0ed4e" isExpanded="false" absoluteBounds="2.75, 15.875, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Consumption_Certificate_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4597a6a7-bb73-4b61-b3b9-84b97f403862" absoluteBounds="2.765, 16.335, 1.9700000000000002, 10.825968424479166" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a2aaa4d4-6f2b-4126-ae2e-baee1c8fac32" isExpanded="false" absoluteBounds="0.625, 15.125, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Consumption_Import_Export" />
+      <nestedChildShapes>
+        <elementListCompartment Id="84212b53-ef27-4c19-b971-214716319c87" absoluteBounds="0.64, 15.585, 1.9700000000000002, 6.5953369140625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2348920d-9dcd-42f7-ad19-5c07ddd9372c" isExpanded="false" absoluteBounds="0.625, 17.375, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ExportStatement_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f254c582-9adf-4c50-9829-4bf1583b703d" absoluteBounds="0.64000000000000012, 17.835, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="92fd0f38-4f8e-40b9-ace3-883a2eaec02c" isExpanded="false" absoluteBounds="0.5, 15.875, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ImportStatementView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b0f0f823-81a8-4c6c-84a3-8f69d01c362e" absoluteBounds="0.515, 16.335, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="88e3923a-6654-40be-a252-65075ee9b6a9" isExpanded="false" absoluteBounds="0.75, 18.125, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/LCItemRemaining_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="827eedd1-a770-4f0e-8150-d80ce999444e" absoluteBounds="0.765, 18.585, 1.9700000000000002, 7.1722412109375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8623fc70-db70-4b07-a4ef-afa18e18c168" isExpanded="false" absoluteBounds="3.125, 16.75, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Recipe_Total_OpenQty" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0cb851d0-7667-4fa3-bd29-95c7c930d6e1" absoluteBounds="3.1400000000000006, 17.21, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a52ab491-3bb8-4dc2-b9fd-c9f91ea6986b" isExpanded="false" absoluteBounds="6.125, 16.5, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ImportItemRemaining_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d36f7a72-8184-42cc-815b-af533a548ba5" absoluteBounds="6.14, 16.96, 1.9700000000000002, 7.556844075520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="af282528-93de-4bce-aa6f-39a3a7c57ec1" isExpanded="false" absoluteBounds="1.25, 3.75, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ExInvItemTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d237e9ef-80b9-4de5-b2ee-78aaecd838b9" absoluteBounds="1.2650000000000006, 4.21, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(3.25 : 4.0375); (3.41666666666667 : 4.0375 : JumpStart); (3.58333333333333 : 4.0375 : JumpEnd); (3.75 : 4.0375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/ExInvItemTab/ExInvItemTab_ExpMeterialUsedTab" />
+      <nodes>
+        <classShapeMoniker Id="af282528-93de-4bce-aa6f-39a3a7c57ec1" />
+        <classShapeMoniker Id="f01e24ab-8ba5-4a44-92f2-a209b831c855" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.75 : 8.375); (4.75 : 7.2420068359375); (3.5 : 7.2420068359375); (3.5 : 3.862498); (3.25 : 3.862498)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/RecipeInfoTab/RecipeInfoTab_ExInvItemTab" />
+      <nodes>
+        <classShapeMoniker Id="90aa56fb-e096-4fef-882b-cd8089b8ceae" />
+        <classShapeMoniker Id="af282528-93de-4bce-aa6f-39a3a7c57ec1" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="b28ad6e6-0c5f-41de-a5d5-3cd9d63ab12d" isExpanded="false" absoluteBounds="9.625, 6.125, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ImportInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fd21a69d-80b2-41b3-b943-62612c692f3e" absoluteBounds="9.64, 6.585, 1.9700000000000002, 7.3645426432291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(10.96875 : 6.575); (10.96875 : 10)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/BondSoftDataContext/ImportInfoTab/ImportInfoTab_ImportItemTab" />
+      <nodes>
+        <classShapeMoniker Id="b28ad6e6-0c5f-41de-a5d5-3cd9d63ab12d" />
+        <classShapeMoniker Id="8f0d7afb-0e67-446a-b80d-d498f0ba118c" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="17a15f19-8571-4b5f-bba0-cf1680401e6d" isExpanded="false" absoluteBounds="0.875, 8.875, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/BuyerInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8f23f7b0-c735-4f3a-9053-e5cfccbd1b3e" absoluteBounds="0.89000000000000012, 9.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="22da6aea-6988-433c-8c69-62f1e323db42" absoluteBounds="4.375, 12, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/BondSoftDataContext/FactoryInfoTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2e3db136-7afd-4290-b1f4-9e6982b432cd" absoluteBounds="4.39, 12.46, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.0625 : 12); (5.0625 : 10.3381982421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/FactoryInfoTab/FactoryInfoTab_RecipeInfoTab" />
+      <nodes>
+        <classShapeMoniker Id="22da6aea-6988-433c-8c69-62f1e323db42" />
+        <classShapeMoniker Id="90aa56fb-e096-4fef-882b-cd8089b8ceae" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(6.375 : 12.9511946614583); (7.28125 : 12.9511946614583); (7.28125 : 9.075)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/FactoryInfoTab/FactoryInfoTab_ItemInfo" />
+      <nodes>
+        <classShapeMoniker Id="22da6aea-6988-433c-8c69-62f1e323db42" />
+        <classShapeMoniker Id="01311d9d-5e20-4789-89fb-6fbd3395e713" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(6.375 : 12.4788435872396); (7.19791666666667 : 12.4788435872396 : JumpStart); (7.36458333333333 : 12.4788435872396 : JumpEnd); (10 : 12.4788435872396)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/FactoryInfoTab/FactoryInfoTab_ImportItemTab" />
+      <nodes>
+        <classShapeMoniker Id="22da6aea-6988-433c-8c69-62f1e323db42" />
+        <classShapeMoniker Id="8f0d7afb-0e67-446a-b80d-d498f0ba118c" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="a692f3c5-15d6-47ae-bb07-9130d54ac663" isExpanded="false" absoluteBounds="3.5, 18.125, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Stock_Info_Sum_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="88ae4bba-99b5-4cd8-b491-d0aa3b76f5b9" absoluteBounds="3.515, 18.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3247dbf9-d584-45ad-bd0a-67f67a2458eb" isExpanded="false" absoluteBounds="1.25, 4.625, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/ExpInvoiceTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="88957512-db45-4d14-882e-ed663899ed15" absoluteBounds="1.2650000000000006, 5.085, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.25 : 4.625); (2.25 : 4.2)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/ExpInvoiceTab/ExpInvoiceTab_ExInvItemTab" />
+      <nodes>
+        <classShapeMoniker Id="3247dbf9-d584-45ad-bd0a-67f67a2458eb" />
+        <classShapeMoniker Id="af282528-93de-4bce-aa6f-39a3a7c57ec1" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="0b7fc05e-d1ce-4ec1-b635-9e5b1d99ccc7" isExpanded="false" absoluteBounds="3.125, 14.875, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Exp_Invoice_Sum_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="eaf263aa-9205-4832-bc55-6945cf58d76a" absoluteBounds="3.14, 15.335, 1.9700000000000002, 6.2107340494791661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6006f6dd-021b-4a6d-91b7-526b70d2d94e" isExpanded="false" absoluteBounds="7.625, 14.75, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Exp_Inv_Trans_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="07568e7e-6ac1-4d05-bd61-430305bd0938" absoluteBounds="7.64, 15.21, 1.9700000000000002, 7.7491455078125009" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f833f200-cad0-419a-9c6d-873cdd7cacb8" isExpanded="false" absoluteBounds="5.5, 15.125, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Bill_In_Custody_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a5f0b3ac-1d7d-46e4-bdc9-2893f801dd87" absoluteBounds="5.515, 15.585, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e7169ce3-9c75-4420-86e7-61a7a89fe179" isExpanded="false" absoluteBounds="0.5, 10.5, 2, 0.45">
+      <DataClassMoniker Name="/BondSoftDataContext/Invoice_Transaction_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="242d3013-8d9b-445f-8d46-5306fdff8eb0" absoluteBounds="0.51500000000000012, 10.96, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(3.09375 : 5.075); (3.09375 : 10.725); (2.5 : 10.725)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/BondSoftDataContext/ExpInvoiceTab/ExpInvoiceTab_Invoice_Transaction_Tab" />
+      <nodes>
+        <classShapeMoniker Id="3247dbf9-d584-45ad-bd0a-67f67a2458eb" />
+        <classShapeMoniker Id="e7169ce3-9c75-4420-86e7-61a7a89fe179" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

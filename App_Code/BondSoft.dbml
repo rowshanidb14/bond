@@ -1,0 +1,1022 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="BondDB" Class="BondSoftDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=ROWSHAN-IT\ROWSHANSV;Initial Catalog=BondDB;Persist Security Info=True;User ID=sa" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="BondDBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.UnitInfoTab" Member="UnitInfoTabs">
+    <Type Name="UnitInfoTab">
+      <Column Name="UnitName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="UnitSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserPermissionTab" Member="UserPermissionTabs">
+    <Type Name="UserPermissionTab">
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AspxName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="[Insert]" Member="Insert" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="[Update]" Member="Update" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="[View]" Member="View" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Approve" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="pid" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Association Name="UserInfoTab_UserPermissionTab" Member="UserInfoTab" ThisKey="UserName" OtherKey="UserName" Type="UserInfoTab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExpMetConsumptionTab" Member="ExpMetConsumptionTabs">
+    <Type Name="ExpMetConsumptionTab">
+      <Column Name="expmetSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="OpeningQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OpeningValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UseConsumQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingVal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="SLNO" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Association Name="ExpMeterialUsedTab_ExpMetConsumptionTab" Member="ExpMeterialUsedTab" ThisKey="expmetSL" OtherKey="expmetSL" Type="ExpMeterialUsedTab" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.SupplierInfoTab" Member="SupplierInfoTabs">
+    <Type Name="SupplierInfoTab">
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SupAddress1" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SupAddress2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SupPhone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SupRemarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="supsl" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExpMetConsumptionView" Member="ExpMetConsumptionViews">
+    <Type Name="ExpMetConsumptionView">
+      <Column Name="RecipeinvSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UsePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastagePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="OpeningQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OpeningValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingVal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UseConsumQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Exporter" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LC_DocNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.RecipeInfoTab" Member="RecipeInfoTabs">
+    <Type Name="RecipeInfoTab">
+      <Column Name="RecipeName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Color" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Weight" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="RecipeStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="RecipeSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Association Name="RecipeInfoTab_RecipeItemTab" Member="RecipeItemTabs" ThisKey="RecipeSL" OtherKey="RecipeSL" Type="RecipeItemTab" />
+      <Association Name="RecipeInfoTab_ExInvItemTab" Member="ExInvItemTabs" ThisKey="RecipeSL" OtherKey="RecipeSL" Type="ExInvItemTab" />
+      <Association Name="FactoryInfoTab_RecipeInfoTab" Member="FactoryInfoTab" ThisKey="FactID" OtherKey="FactSL" Type="FactoryInfoTab" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ItemInfo" Member="ItemInfos">
+    <Type Name="ItemInfo">
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalValu" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Association Name="ItemInfo_ImportItemTab" Member="ImportItemTabs" ThisKey="ItemName" OtherKey="ItemName" Type="ImportItemTab" />
+      <Association Name="ItemInfo_RecipeItemTab" Member="RecipeItemTabs" ThisKey="ItemName" OtherKey="ItemName" Type="RecipeItemTab" />
+      <Association Name="ItemInfo_ExpMeterialUsedTab" Member="ExpMeterialUsedTabs" ThisKey="ItemName" OtherKey="ItemName" Type="ExpMeterialUsedTab" />
+      <Association Name="FactoryInfoTab_ItemInfo" Member="FactoryInfoTab" ThisKey="FactID" OtherKey="FactSL" Type="FactoryInfoTab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ImportItemTab" Member="ImportItemTabs">
+    <Type Name="ImportItemTab">
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="TotalCloseValue" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="DocNo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="LCItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="ImportItemTab_ImportInvGRNItem_Tab" Member="ImportInvGRNItem_Tabs" ThisKey="ImpItemSL" OtherKey="ImpItemSL" Type="ImportInvGRNItem_Tab" />
+      <Association Name="ItemInfo_ImportItemTab" Member="ItemInfo" ThisKey="ItemName" OtherKey="ItemName" Type="ItemInfo" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="LCItem_Tab_ImportItemTab" Member="LCItem_Tab" ThisKey="LCItemSL" OtherKey="LCItemSL" Type="LCItem_Tab" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="ImportInfoTab_ImportItemTab" Member="ImportInfoTab" ThisKey="DocNo" OtherKey="DocNo" Type="ImportInfoTab" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="FactoryInfoTab_ImportItemTab" Member="FactoryInfoTab" ThisKey="FactID" OtherKey="FactSL" Type="FactoryInfoTab" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ImportInvGRNItem_Tab" Member="ImportInvGRNItem_Tabs">
+    <Type Name="ImportInvGRNItem_Tab">
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="GrnQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ReadOutQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="ImInGRItemSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="GRSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="ImportItemTab_ImportInvGRNItem_Tab" Member="ImportItemTab" ThisKey="ImpItemSL" OtherKey="ImpItemSL" Type="ImportItemTab" IsForeignKey="true" />
+      <Association Name="ImportInvGRN_Tab_ImportInvGRNItem_Tab" Member="ImportInvGRN_Tab" ThisKey="GRSL" OtherKey="GRSL" Type="ImportInvGRN_Tab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.AmendmentItem_Tab" Member="AmendmentItem_Tabs">
+    <Type Name="AmendmentItem_Tab">
+      <Column Name="AmendSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AmendItemSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="LCItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AmendQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="PreLCPrice" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AmendPrice" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AmendTotal" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Association Name="AmendmentInfo_Tab_AmendmentItem_Tab" Member="AmendmentInfo_Tab" ThisKey="AmendSL" OtherKey="AmendSL" Type="AmendmentInfo_Tab" IsForeignKey="true" />
+      <Association Name="LCItem_Tab_AmendmentItem_Tab" Member="LCItem_Tab" ThisKey="LCItemSL" OtherKey="LCItemSL" Type="LCItem_Tab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ImportInvGRN_Tab" Member="ImportInvGRN_Tabs">
+    <Type Name="ImportInvGRN_Tab">
+      <Column Name="GRSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="GRNNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GRN_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GatePassNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GatePassDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="File_No" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GRN_Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Association Name="ImportInvGRN_Tab_ImportInvGRNItem_Tab" Member="ImportInvGRNItem_Tabs" ThisKey="GRSL" OtherKey="GRSL" Type="ImportInvGRNItem_Tab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.AgentInfoTab" Member="AgentInfoTabs">
+    <Type Name="AgentInfoTab">
+      <Column Name="AgentID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="AgentName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AgentAddress" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LCInfo_Tab" Member="LCInfo_Tabs">
+    <Type Name="LCInfo_Tab">
+      <Column Name="LCID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="type" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LCNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCIssueDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LCStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="StatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PINO" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="PIDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CoverNodeNo" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CoverNodeDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExpiryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LastShipmentDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BankName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="NameOfBeneficiary" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TolleranceLimit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CreditTerms" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCutilization" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCOpeningCharge" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InsurenceName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Premium" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Updatdat" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Approval" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Aprvuser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="aprvdat" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="MaterialType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Association Name="LCInfo_Tab_AmendmentInfo_Tab" Member="AmendmentInfo_Tabs" ThisKey="LCID" OtherKey="LCID" Type="AmendmentInfo_Tab" />
+      <Association Name="LCInfo_Tab_LCItem_Tab" Member="LCItem_Tabs" ThisKey="LCID" OtherKey="LCID" Type="LCItem_Tab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserInfoTab" Member="UserInfoTabs">
+    <Type Name="UserInfoTab">
+      <Column Name="Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="UserInfoTab_UserPermissionTab" Member="UserPermissionTabs" ThisKey="UserName" OtherKey="UserName" Type="UserPermissionTab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.AmendmentInfo_Tab" Member="AmendmentInfo_Tabs">
+    <Type Name="AmendmentInfo_Tab">
+      <Column Name="AmendSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="AmendmentType" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AmendmentNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AmendmentDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="AmendmentDescrip" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LCLastShipDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LastShipdate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UpdateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="AmendmentInfo_Tab_AmendmentItem_Tab" Member="AmendmentItem_Tabs" ThisKey="AmendSL" OtherKey="AmendSL" Type="AmendmentItem_Tab" />
+      <Association Name="LCInfo_Tab_AmendmentInfo_Tab" Member="LCInfo_Tab" ThisKey="LCID" OtherKey="LCID" Type="LCInfo_Tab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.RecipeItemTab" Member="RecipeItemTabs">
+    <Type Name="RecipeItemTab">
+      <Column Name="RecipeSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="[Use%]" Member="Use_" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="[Wastage%]" Member="Wastage_" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UseForm" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="RecItemSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="SubmitDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="MaterialType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="ItemInfo_RecipeItemTab" Member="ItemInfo" ThisKey="ItemName" OtherKey="ItemName" Type="ItemInfo" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="RecipeInfoTab_RecipeItemTab" Member="RecipeInfoTab" ThisKey="RecipeSL" OtherKey="RecipeSL" Type="RecipeInfoTab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LCItem_Tab" Member="LCItem_Tabs">
+    <Type Name="LCItem_Tab">
+      <Column Name="LCID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LCQuantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="BCI_P" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="CSP" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCItemSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TPI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IPI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="LCItem_Tab_ImportItemTab" Member="ImportItemTabs" ThisKey="LCItemSL" OtherKey="LCItemSL" Type="ImportItemTab" />
+      <Association Name="LCItem_Tab_AmendmentItem_Tab" Member="AmendmentItem_Tabs" ThisKey="LCItemSL" OtherKey="LCItemSL" Type="AmendmentItem_Tab" />
+      <Association Name="LCInfo_Tab_LCItem_Tab" Member="LCInfo_Tab" ThisKey="LCID" OtherKey="LCID" Type="LCInfo_Tab" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LCItemTemp_Tab" Member="LCItemTemp_Tabs">
+    <Type Name="LCItemTemp_Tab">
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="BCI_P" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="lctempsl" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CSP" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TPI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IPI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Complete_ItemInfo_View" Member="Complete_ItemInfo_Views">
+    <Type Name="Complete_ItemInfo_View">
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="LCQuantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="BCI_P" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="CSP" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCItemSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TPI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IPI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LCIssueDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LCStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="StatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PINO" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="PIDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CoverNodeNo" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CoverNodeDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExpiryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LastShipmentDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BankName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="NameOfBeneficiary" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TolleranceLimit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CreditTerms" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCutilization" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCOpeningCharge" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InsurenceName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Premium" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="MaterialType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="DocNo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_Doc" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IPNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="IPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SuppName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CNF_Agent" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="BLNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BL_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Vess_FLT_Truck" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Bank_Ref" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Bank_Ref_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModeOfPayment" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MOP_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TotalInvQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalInvValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="CNF_Bill" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ImportRemarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="File_No" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BCI_Cer_No" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InvPrice" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InvTotal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCloseValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="FactSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="FactAddress2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SourceOfCountry" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Stock_Info_View" Member="Stock_Info_Views">
+    <Type Name="Stock_Info_View">
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="UseConsumQty" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_Doc" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.AmendmentInfo_View" Member="AmendmentInfo_Views">
+    <Type Name="AmendmentInfo_View">
+      <Column Name="LCID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="type" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LCIssueDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LCStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="StatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PINO" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="PIDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CoverNodeNo" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CoverNodeDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExpiryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LastShipmentDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BankName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="NameOfBeneficiary" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TolleranceLimit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CreditTerms" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCutilization" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCOpeningCharge" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InsurenceName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Premium" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCQuantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="BCI_P" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="LCItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AmendQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="PreLCPrice" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AmendPrice" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AmendTotal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AmendmentType" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AmendmentNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AmendmentDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="AmendmentDescrip" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LCLastShipDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LastShipdate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExpMeterialUsedTab" Member="ExpMeterialUsedTabs">
+    <Type Name="ExpMeterialUsedTab">
+      <Column Name="RecipeinvSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UsePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastagePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalUPQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="RecipeItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="expmetSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="ExpMeterialUsedTab_ExpMetConsumptionTab" Member="ExpMetConsumptionTabs" ThisKey="expmetSL" OtherKey="expmetSL" Type="ExpMetConsumptionTab" />
+      <Association Name="ItemInfo_ExpMeterialUsedTab" Member="ItemInfo" ThisKey="ItemName" OtherKey="ItemName" Type="ItemInfo" IsForeignKey="true" />
+      <Association Name="ExInvItemTab_ExpMeterialUsedTab" Member="ExInvItemTab" ThisKey="RecipeinvSL" OtherKey="RecipeinvSL" Type="ExInvItemTab" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.CalculationBasedOn_Recipe" Member="CalculationBasedOn_Recipes">
+    <Type Name="CalculationBasedOn_Recipe">
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="RecipeinvSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="RecipeSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="RecipeName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="UsePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastagePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalUPQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenQty" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="expmetSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="TotalCloseValue" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="invsl" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Consumption_Certificate_View" Member="Consumption_Certificate_Views">
+    <Type Name="Consumption_Certificate_View">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Exporter" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LC_DocNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_DocType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Buyer" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_PCS" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Rate" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCarton" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastagePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalUPQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OpeningQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OpeningValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingVal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="UseConsumQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="CartonType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TotalCloseValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="SLNO" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaterialType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Consumption_Import_Export" Member="Consumption_Import_Exports">
+    <Type Name="Consumption_Import_Export">
+      <Column Name="DocNo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_Doc" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="IPNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="IPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SuppName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UseConsumQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UseConsumValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TakenQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ClosingVal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="WastagePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExportStatement_View" Member="ExportStatement_Views">
+    <Type Name="ExportStatement_View">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="RecipeSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="RealizeAmt" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ImportStatementView" Member="ImportStatementViews">
+    <Type Name="ImportStatementView">
+      <Column Name="DocNo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_Doc" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IPNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="IPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SuppName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCloseValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LCItemRemaining_View" Member="LCItemRemaining_Views">
+    <Type Name="LCItemRemaining_View">
+      <Column Name="LCNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LCIssueDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LCStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="StatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PINO" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="PIDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CoverNodeNo" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CoverNodeDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExpiryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LastShipmentDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BankName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="NameOfBeneficiary" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TolleranceLimit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCutilization" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CreditTerms" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LCOpeningCharge" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Premium" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Updatdat" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LCQuantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="Remaining" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="LCItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsurenceName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LCID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="type" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AmendQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="MaterialType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Recipe_Total_OpenQty" Member="Recipe_Total_OpenQties">
+    <Type Name="Recipe_Total_OpenQty">
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="[Use%]" Member="Use_" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="[Wastage%]" Member="Wastage_" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="RecipeName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ImportItemRemaining_View" Member="ImportItemRemaining_Views">
+    <Type Name="ImportItemRemaining_View">
+      <Column Name="DocNo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_Doc" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IPNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="IPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SuppName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CNF_Agent" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="SourceOfCountry" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BLNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BL_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Vess_FLT_Truck" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Bank_Ref" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Bank_Ref_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModeOfPayment" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MOP_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="CNF_Bill" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="File_No" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="GrnQty" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="RemainingGRN" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ImpItemSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExInvItemTab" Member="ExInvItemTabs">
+    <Type Name="ExInvItemTab">
+      <Column Name="RecipeSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_PCS" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Rate" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCarton" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="CartonType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="RecipeinvSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="invsl" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="ExInvItemTab_ExpMeterialUsedTab" Member="ExpMeterialUsedTabs" ThisKey="RecipeinvSL" OtherKey="RecipeinvSL" Type="ExpMeterialUsedTab" />
+      <Association Name="RecipeInfoTab_ExInvItemTab" Member="RecipeInfoTab" ThisKey="RecipeSL" OtherKey="RecipeSL" Type="RecipeInfoTab" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="ExpInvoiceTab_ExInvItemTab" Member="ExpInvoiceTab" ThisKey="invsl" OtherKey="invsl" Type="ExpInvoiceTab" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ImportInfoTab" Member="ImportInfoTabs">
+    <Type Name="ImportInfoTab">
+      <Column Name="DocNo" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_Doc" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IPNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="IPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SuppName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CNF_Agent" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="SourceOfCountry" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BLNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BL_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Vess_FLT_Truck" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Bank_Ref" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Bank_Ref_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModeOfPayment" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MOP_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TotalInvQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalInvValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="CNF_Bill" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="File_No" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FileID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="BCI_Cer_No" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="MaterialType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ReadOutUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ReadOutDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="ImportInfoTab_ImportItemTab" Member="ImportItemTabs" ThisKey="DocNo" OtherKey="DocNo" Type="ImportItemTab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.BuyerInfoTab" Member="BuyerInfoTabs">
+    <Type Name="BuyerInfoTab">
+      <Column Name="BuyerName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress1" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerPhone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.FactoryInfoTab" Member="FactoryInfoTabs">
+    <Type Name="FactoryInfoTab">
+      <Column Name="FactSL" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="FactAddress2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="FactoryInfoTab_RecipeInfoTab" Member="RecipeInfoTabs" ThisKey="FactSL" OtherKey="FactID" Type="RecipeInfoTab" />
+      <Association Name="FactoryInfoTab_ItemInfo" Member="ItemInfos" ThisKey="FactSL" OtherKey="FactID" Type="ItemInfo" />
+      <Association Name="FactoryInfoTab_ImportItemTab" Member="ImportItemTabs" ThisKey="FactSL" OtherKey="FactID" Type="ImportItemTab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Stock_Info_Sum_View" Member="Stock_Info_Sum_Views">
+    <Type Name="Stock_Info_Sum_View">
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="ItemSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ReadOutStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExpInvoiceTab" Member="ExpInvoiceTabs">
+    <Type Name="ExpInvoiceTab">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Exporter" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LC_DocNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_DocType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Buyer" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="RealizeAmt" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="invsl" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DocReturnDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReturnUser" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ExInvStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExInvStatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExInvStatusUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="ExpInvoiceTab_ExInvItemTab" Member="ExInvItemTabs" ThisKey="invsl" OtherKey="invsl" Type="ExInvItemTab" />
+      <Association Name="ExpInvoiceTab_Invoice_Transaction_Tab" Member="Invoice_Transaction_Tabs" ThisKey="invsl" OtherKey="invsl" Type="Invoice_Transaction_Tab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Exp_Invoice_Sum_View" Member="Exp_Invoice_Sum_Views">
+    <Type Name="Exp_Invoice_Sum_View">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Exporter" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LC_DocNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_DocType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Buyer" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="RealizeAmt" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="invsl" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DocReturnDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReturnUser" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Total_PCS" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCarton" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ExInvStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExInvStatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExInvStatusUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Exp_Inv_Trans_View" Member="Exp_Inv_Trans_Views">
+    <Type Name="Exp_Inv_Trans_View">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Exporter" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LC_DocNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_DocType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Buyer" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="RealizeAmt" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="invsl" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DocReturnDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReturnUser" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Total_PCS" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCarton" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ExInvStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExInvStatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExInvStatusUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Send_By" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Sending_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Send_Remarks" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Concern_Dept" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Received_By" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Received_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Rcv_Remarks" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="RcvSL" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Bill_In_Custody_View" Member="Bill_In_Custody_Views">
+    <Type Name="Bill_In_Custody_View">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExInvStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExInvStatusDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExInvStatusUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Buyer" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Total_PCS" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCarton" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="maxrcvsl" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Send_By" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Sending_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Received_By" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Received_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Concern_Dept" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Rcv_Remarks" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Invoice_Transaction_Tab" Member="Invoice_Transaction_Tabs">
+    <Type Name="Invoice_Transaction_Tab">
+      <Column Name="Send_By" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Sending_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Send_Remarks" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Concern_Dept" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Received_By" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Received_Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Rcv_Remarks" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="RcvSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="invsl" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="ExpInvoiceTab_Invoice_Transaction_Tab" Member="ExpInvoiceTab" ThisKey="invsl" OtherKey="invsl" Type="ExpInvoiceTab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Function Name="dbo.SP_ConsumptionCertificate_BaseDate" Method="SP_ConsumptionCertificate_BaseDate">
+    <Parameter Name="factid" Type="System.Int32" DbType="Int" />
+    <Parameter Name="fdate" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="tdate" Type="System.DateTime" DbType="DateTime" />
+    <ElementType Name="SP_ConsumptionCertificate_BaseDateResult">
+      <Column Name="InvNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InvDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Exporter" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LC_DocNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LC_DocDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LC_DocType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Buyer" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BuyerAddress" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ExpNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ExpDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EPNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EPDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ShipBillNO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShipBillDate1" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Agent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="FactID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_PCS" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Rate" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalCarton" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="UsedQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastagePercent" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="WastageQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalUPQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="AfterUseQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Total" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OpeningQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OpeningValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ClosingVal" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="BillEntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ItemType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="UseConsumQty" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TakenValue" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="CartonType" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="DocSL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FileNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FactName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FactAddress1" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="BillEntryNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BondNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+</Database>
